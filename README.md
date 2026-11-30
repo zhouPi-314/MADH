@@ -1,8 +1,26 @@
+<div align="center">
+
 # MADH
 
-**English** | [简体中文](README.zh-CN.md)
+### Multi-Agent Development Hub
 
 **Your local control plane for multi-Agent development.**
+
+[![Windows 11](https://img.shields.io/badge/Windows-11-0078D4?logo=windows&logoColor=white&style=flat-square)](https://www.microsoft.com/windows/windows-11)
+[![Electron 45.5](https://img.shields.io/badge/Electron-45.5-47848F?logo=electron&logoColor=white&style=flat-square)](https://www.electronjs.org/)
+[![React 19.3](https://img.shields.io/badge/React-19.3-61DAFB?logo=react&logoColor=black&style=flat-square)](https://react.dev/)
+[![TypeScript 7.0](https://img.shields.io/badge/TypeScript-7.0-3178C6?logo=typescript&logoColor=white&style=flat-square)](https://www.typescriptlang.org/)
+
+[![Node.js 24](https://img.shields.io/badge/Node.js-24-339933?logo=nodedotjs&logoColor=white&style=flat-square)](https://nodejs.org/)
+[![pnpm 11](https://img.shields.io/badge/pnpm-11-F69220?logo=pnpm&logoColor=white&style=flat-square)](https://pnpm.io/)
+[![Fastify 5](https://img.shields.io/badge/Fastify-5-000000?logo=fastify&logoColor=white&style=flat-square)](https://fastify.dev/)
+[![SQLite 3.54](https://img.shields.io/badge/SQLite-3.54-003B57?logo=sqlite&logoColor=white&style=flat-square)](https://www.sqlite.org/)
+[![Tests](https://img.shields.io/badge/tests-232%20passed-brightgreen?logo=vitest&logoColor=white&style=flat-square)](#quick-start)
+[![Status](https://img.shields.io/badge/status-public%20preview-2F81F7?style=flat-square)](#roadmap)
+
+**English** · [简体中文](README.zh-CN.md) · [User Guide](docs/user-guide.md) · [Architecture](docs/development/architecture.md) · [Known Issues](docs/release/KNOWN_ISSUES.md)
+
+</div>
 
 MADH (Multi-Agent Development Hub) is a Windows-first desktop and local-service
 platform for discovering, organizing, and supervising AI development Agents.
@@ -44,7 +62,7 @@ MADH is being built to provide a local source of truth across those tools:
 6. **Configurable local storage.** Large developer data and toolboxes can use a
    preferred data root, while installation paths remain user-selectable.
 
-## Planned Product Experience
+## Roadmap
 
 | Area | User value | Status |
 | --- | --- | --- |

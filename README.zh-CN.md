@@ -1,8 +1,26 @@
+<div align="center">
+
 # MADH
 
-[English](README.md) | **简体中文**
+### Multi-Agent Development Hub
 
-**面向多 Agent 开发的本地控制平面。**
+**面向多 Agent 开发的本地控制平面**
+
+[![Windows 11](https://img.shields.io/badge/Windows-11-0078D4?logo=windows&logoColor=white&style=flat-square)](https://www.microsoft.com/windows/windows-11)
+[![Electron 45.5](https://img.shields.io/badge/Electron-45.5-47848F?logo=electron&logoColor=white&style=flat-square)](https://www.electronjs.org/)
+[![React 19.3](https://img.shields.io/badge/React-19.3-61DAFB?logo=react&logoColor=black&style=flat-square)](https://react.dev/)
+[![TypeScript 7.0](https://img.shields.io/badge/TypeScript-7.0-3178C6?logo=typescript&logoColor=white&style=flat-square)](https://www.typescriptlang.org/)
+
+[![Node.js 24](https://img.shields.io/badge/Node.js-24-339933?logo=nodedotjs&logoColor=white&style=flat-square)](https://nodejs.org/)
+[![pnpm 11](https://img.shields.io/badge/pnpm-11-F69220?logo=pnpm&logoColor=white&style=flat-square)](https://pnpm.io/)
+[![Fastify 5](https://img.shields.io/badge/Fastify-5-000000?logo=fastify&logoColor=white&style=flat-square)](https://fastify.dev/)
+[![SQLite 3.54](https://img.shields.io/badge/SQLite-3.54-003B57?logo=sqlite&logoColor=white&style=flat-square)](https://www.sqlite.org/)
+[![Tests](https://img.shields.io/badge/tests-232%20passed-brightgreen?logo=vitest&logoColor=white&style=flat-square)](#快速开始)
+[![Status](https://img.shields.io/badge/status-public%20preview-2F81F7?style=flat-square)](#已实现能力)
+
+[English](README.md) · **简体中文** · [用户指南](docs/user-guide.zh-CN.md) · [架构说明](docs/development/architecture.md) · [已知问题](docs/release/KNOWN_ISSUES.md)
+
+</div>
 
 MADH（Multi-Agent Development Hub）是一款 Windows 优先的桌面端与本地服务
 平台，用于发现、组织、调度和审计不同来源的 AI 开发 Agent。产品采用
