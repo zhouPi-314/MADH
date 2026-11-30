@@ -1,0 +1,37 @@
+{
+  "name": "madh",
+  "version": "0.1.0-dev",
+  "private": true,
+  "description": "Local-first multi-Agent development collaboration hub",
+  "license": "UNLICENSED",
+  "packageManager": "pnpm@11.28.5",
+  "engines": {
+    "node": ">=24.0.0",
+    "pnpm": ">=11.0.0"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "services/*"
+  ],
+  "scripts": {
+    "build": "pnpm -r --if-present build && node scripts/build-windows-sandbox-runner.mjs",
+    "build:sandbox": "node scripts/build-windows-sandbox-runner.mjs",
+    "check": "pnpm -r --if-present check && node --test tests/bootstrap/workspace.test.mjs tests/s1/sandbox-runner-encoding.test.mjs",
+    "dev": "pnpm --filter @madh/desktop start",
+    "package:probe": "node scripts/package-s1.mjs && node scripts/verify-s1-ui.mjs --packaged",
+    "predev": "pnpm build",
+    "test": "pnpm build && pnpm -r --if-present test && node --test tests/bootstrap/workspace.test.mjs tests/s1/measurement.test.mjs tests/s1/sandbox-runner-encoding.test.mjs",
+    "audit:prod": "pnpm audit --prod --registry=https://registry.npmjs.org",
+    "generate:sbom": "pnpm sbom --sbom-format cyclonedx --lockfile-only --prod --sbom-type application --sbom-authors \"MADH Contributors\" --sbom-supplier \"MADH Contributors\" --out artifacts/madh-sbom.cdx.json",
+    "verify:ui": "pnpm build && node scripts/verify-s1-ui.mjs",
+    "verify:paper-crane": "node scripts/run-paper-crane-collaboration.mjs",
+    "package:release": "node scripts/package-s1.mjs --release"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "playwright-core": "1.65.1",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}

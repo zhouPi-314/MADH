@@ -1,0 +1,34 @@
+appId: com.madh.desktop
+productName: MADH
+asar: true
+electronDist: node_modules/electron/dist
+directories:
+  output: ../../artifacts/package
+files:
+  - dist/electron/**
+  - package.json
+extraResources:
+  - from: ../../artifacts/sandbox
+    to: sandbox
+  - from: ../../.cache/packaging/core-runtime/dist
+    to: core/dist
+  - from: ../../.cache/packaging/core-runtime/package.json
+    to: core/package.json
+  - from: ../../.cache/packaging/core-runtime/node_modules
+    to: core/node_modules
+  - from: dist/ui
+    to: ui
+win:
+  icon: build/icon.ico
+  target:
+    - target: dir
+      arch:
+        - x64
+    - target: nsis
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  deleteAppDataOnUninstall: false

@@ -1,0 +1,11 @@
+{
+  "name": "@madh-experiment/sqlite-binding",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test adapter.test.mjs",
+    "probe:node:builtin": "node probe.mjs node:sqlite",
+    "probe:node:better": "node probe.mjs better-sqlite3"
+  }
+}

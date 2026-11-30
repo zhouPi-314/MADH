@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "id": "plugin.markdown-report",
+  "name": "Markdown Report",
+  "version": "1.0.0",
+  "publisher": "MADH Contributors",
+  "description": "Renders structured local report content as Markdown without network or filesystem access.",
+  "source": "builtin",
+  "homepage": null,
+  "repository": null,
+  "license": "UNLICENSED",
+  "licenseUrl": null,
+  "supportedPlatforms": [
+    "win32"
+  ],
+  "compatibility": {
+    "minCoreVersion": "0.1.0",
+    "maxCoreVersion": null
+  },
+  "dependencies": [],
+  "conflicts": [],
+  "capabilities": [
+    "report.markdown"
+  ],
+  "permissions": [
+    "report.content"
+  ],
+  "entrypoint": {
+    "kind": "declarative",
+    "handler": "markdown-report"
+  }
+}

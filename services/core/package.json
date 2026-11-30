@@ -1,0 +1,30 @@
+{
+  "name": "@madh/core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/main.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "pretest": "node ../../scripts/build-windows-sandbox-runner.mjs",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fastify/static": "11.0.0",
+    "@madh/contracts": "workspace:*",
+    "better-sqlite3": "13.2.0",
+    "fastify": "5.12.8",
+    "playwright-core": "1.65.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "9.6.0",
+    "@types/node": "24.19.4",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}

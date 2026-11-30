@@ -1,0 +1,38 @@
+{
+  "usage": "Agent identity marks in the local MADH desktop interface",
+  "distributionStatus": "public technical preview",
+  "assets": [
+    {
+      "name": "OpenAI Codex",
+      "projectFile": "codex.png",
+      "projectSha256": "51755ab0472d82d982d0a57101efe19a183dfcd5bdda545b7445635856202027",
+      "source": "Installed OpenAI.Codex 26.1120.6357.0 Windows package",
+      "license": "UNKNOWN",
+      "notes": "Official product icon normalized to 128x128 for product identification."
+    },
+    {
+      "name": "DeepSeek Harness",
+      "projectFile": "deepseek-harness.png",
+      "projectSha256": "08cb80a4b27bccb07890d395f5896bb02fbb1c114ba371d7415609eba39769f0",
+      "source": "Installed DeepSeek Harness 0.2.1-rc.5 application",
+      "license": "UNKNOWN",
+      "notes": "Official application icon normalized to 128x128 for product identification."
+    },
+    {
+      "name": "Doubao Desktop",
+      "projectFile": "doubao.png",
+      "projectSha256": "3345e594ddc4ebb3d8e5ef8819f66582085d957d1decf1177776eaed795d7e86",
+      "source": "Installed Doubao Desktop 2.32.6 application",
+      "license": "UNKNOWN",
+      "notes": "Official application icon normalized to 128x128 for product identification."
+    },
+    {
+      "name": "WorkBuddy AI",
+      "projectFile": "workbuddy.png",
+      "projectSha256": "d384bad0436111bb9c35c0cc6b9ff727c97b8f1ec8a83ddb04c2f206db97d7d2",
+      "source": "Installed WorkBuddy AI 5.11.7 application",
+      "license": "UNKNOWN",
+      "notes": "Official application icon normalized to 128x128 for product identification."
+    }
+  ]
+}

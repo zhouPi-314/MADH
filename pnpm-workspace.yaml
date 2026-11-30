@@ -1,0 +1,14 @@
+packages:
+  - apps/*
+  - packages/*
+  - services/*
+allowBuilds:
+  electron-winstaller: true
+overrides:
+  minimatch: 11.0.9
+cacheDir: D:/MADH_V1.0/.cache/pnpm
+minimumReleaseAgeExclude:
+  - '@fastify/static@11.0.0'
+  - vite@8.4.0
+  - lucide-react@1.82.0
+storeDir: D:/MADH_V1.0/.pnpm-store

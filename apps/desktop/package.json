@@ -1,0 +1,33 @@
+{
+  "name": "@madh/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MADH desktop management shell",
+  "author": "MADH Contributors",
+  "type": "module",
+  "main": "./dist/electron/main.js",
+  "scripts": {
+    "build": "vite build && tsc -p tsconfig.electron.json",
+    "check": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.electron.json --noEmit",
+    "start": "electron .",
+    "test": "pnpm --filter @madh/core build && vitest run"
+  },
+  "dependencies": {
+    "lucide-react": "1.82.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@madh/contracts": "workspace:*",
+    "@madh/core": "workspace:*",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "electron": "45.5.0",
+    "electron-builder": "26.18.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.0",
+    "vitest": "5.1.2"
+  }
+}
